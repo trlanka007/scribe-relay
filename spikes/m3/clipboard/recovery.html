@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>M3 candidate recovery transformations</title>
+<style>body{font:16px system-ui;max-width:760px;margin:2rem auto;padding:1rem}button{margin:.5rem}pre{white-space:pre-wrap}#receiver{border:1px solid;padding:1rem}</style>
+<h1>Candidate recovery transformations — synthetic experiment</h1>
+<p>Not production rules. Copy explicitly, paste manually into a fresh unpublished Article. No network calls or storage.</p>
+<button id="copy">Copy candidate HTML + plain text</button>
+<button id="select">Select candidate for manual copy</button>
+<p id="status" role="status">No action yet.</p>
+<section id="fixture">
+<h2>F02 — Formatting checkpoint</h2>
+<p>F01 — Unicode: café, తెలుగు, 日本語, αβγ.</p>
+<p>Second line.</p>
+<p>F02 — <strong>Bold text</strong>, <em>italic text</em>, inlineCode().</p>
+<h3>F03 — Links and lists</h3>
+<p><a href="https://example.com/">Example reference</a></p>
+<ol><li>First ordered item</li><li>Second ordered item</li></ol>
+<ul><li>Parent item</li><li>↳ Nested item</li><li>Second unordered item</li></ul>
+<blockquote>F04 — Synthetic quotation.</blockquote><hr>
+<p>Feature: Alpha — Value: One</p>
+<p>Feature: Beta — Value: Two</p>
+<pre><code>const value = 42;
+if (value &gt; 0) {
+  console.log("fixture");
+}</code></pre>
+</section>
+<h2>Local receiver</h2><div id="receiver" contenteditable="plaintext-only" role="textbox" aria-label="Synthetic paste receiver">Paste here</div><pre id="report"></pre>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const fixture = el("fixture");
+const status = message => { el("status").textContent = message; };
+el("copy").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      "text/html": new Blob([fixture.innerHTML], {type:"text/html"}),
+      "text/plain": new Blob([fixture.innerText], {type:"text/plain"})
+    })]);
+    status("Rich write resolved; destination fidelity unverified.");
+  } catch (e) { status("Rich write failed: " + e.name + ". Use manual selection."); }
+});
+el("select").addEventListener("click", () => {
+  const range = document.createRange();
+  range.selectNodeContents(fixture);
+  const selection = getSelection();
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status("Selected. Press Ctrl+C yourself.");
+});
+el("receiver").addEventListener("paste", e => {
+  e.preventDefault();
+  const d = e.clipboardData;
+  if (!d) { status("No clipboard data exposed."); return; }
+  el("report").textContent = JSON.stringify({types:Array.from(d.types),html:d.getData("text/html"),plain:d.getData("text/plain")},null,2);
+});
+</script></html>
