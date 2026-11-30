@@ -1,0 +1,92 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pins": {
+    "markdown-it-py": "4.2.0",
+    "mistune": "3.3.4",
+    "python-docx": "1.2.0",
+    "Pillow": "13.0.0"
+  },
+  "installed": {
+    "markdown-it-py": "4.2.0",
+    "mistune": "3.3.4",
+    "python-docx": "1.2.0",
+    "Pillow": "13.0.0"
+  },
+  "pins_match": true,
+  "expected_blobs": {
+    "safety_probe.py": "ee9d3a953b294fbf9c2cba3de54548fe511ceedd",
+    "opc_probe.py": "cf5c48a6ec1623e2c7a89bbfab256db81c599b05",
+    "integrated_probe.py": "cba2614ab39575a3a4a6ffa19823988fb1106bf1",
+    "package_probe.py": "ea634c302ae6a6a31237d5fe7462aaa27e30949e",
+    "generated_probe.py": "a058788dd08819a87c92fc0da0c8137e6c58c2f2",
+    "markdown_probe.py": "d3feb144e03e70b9d99ec0800c7d5e25ec4ec38f",
+    "disposition_probe.py": "7f5f605728ba3e816b114f5c1b650a1c18162888",
+    "compare.py": "1553fbd66df91a3f4318a674345ab9953b5c231e",
+    "fixture.md": "783bc9d63f45425fa41aa27d8e4237f7f63131da",
+    "requirements.txt": "9a763a05332a1553a86db983e5832a1ef37e7031"
+  },
+  "actual_blobs": {
+    "safety_probe.py": "ee9d3a953b294fbf9c2cba3de54548fe511ceedd",
+    "opc_probe.py": "cf5c48a6ec1623e2c7a89bbfab256db81c599b05",
+    "integrated_probe.py": "cba2614ab39575a3a4a6ffa19823988fb1106bf1",
+    "package_probe.py": "ea634c302ae6a6a31237d5fe7462aaa27e30949e",
+    "generated_probe.py": "a058788dd08819a87c92fc0da0c8137e6c58c2f2",
+    "markdown_probe.py": "d3feb144e03e70b9d99ec0800c7d5e25ec4ec38f",
+    "disposition_probe.py": "7f5f605728ba3e816b114f5c1b650a1c18162888",
+    "compare.py": "1553fbd66df91a3f4318a674345ab9953b5c231e",
+    "fixture.md": "783bc9d63f45425fa41aa27d8e4237f7f63131da",
+    "requirements.txt": "9a763a05332a1553a86db983e5832a1ef37e7031"
+  },
+  "blobs_match": true,
+  "runs": [
+    {
+      "script": "safety_probe.py",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_bad_xml (__main__.Tests.test_bad_xml) ... ok\ntest_complex_inventory (__main__.Tests.test_complex_inventory) ... ok\ntest_dtd (__main__.Tests.test_dtd) ... ok\ntest_duplicate (__main__.Tests.test_duplicate) ... ok\ntest_external (__main__.Tests.test_external) ... ok\ntest_invalid_zip (__main__.Tests.test_invalid_zip) ... ok\ntest_missing_body (__main__.Tests.test_missing_body) ... ok\ntest_path (__main__.Tests.test_path) ... ok\ntest_reconciliation (__main__.Tests.test_reconciliation) ... ok\ntest_size (__main__.Tests.test_size) ... ok\ntest_urls (__main__.Tests.test_urls) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.008s\n\nOK\n"
+    },
+    {
+      "script": "opc_probe.py",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_cycle_is_finite (__main__.Tests.test_cycle_is_finite) ... ok\ntest_duplicate (__main__.Tests.test_duplicate) ... ok\ntest_invalid_targets (__main__.Tests.test_invalid_targets) ... ok\ntest_malformed_target_aliases (__main__.Tests.test_malformed_target_aliases) ... ok\ntest_occurrences (__main__.Tests.test_occurrences) ... ok\ntest_orphan_relationship_part (__main__.Tests.test_orphan_relationship_part) ... ok\ntest_raw_and_encoded_controls (__main__.Tests.test_raw_and_encoded_controls) ... ok\ntest_relative_and_absolute (__main__.Tests.test_relative_and_absolute) ... ok\ntest_root (__main__.Tests.test_root) ... ok\ntest_scoped_ids (__main__.Tests.test_scoped_ids) ... ok\ntest_unknown_mode (__main__.Tests.test_unknown_mode) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.003s\n\nOK\n"
+    },
+    {
+      "script": "integrated_probe.py",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_asset_identity_and_occurrences (__main__.Tests.test_asset_identity_and_occurrences) ... ok\ntest_external_and_header (__main__.Tests.test_external_and_header) ... ok\ntest_missing_asset (__main__.Tests.test_missing_asset) ... ok\ntest_order (__main__.Tests.test_order) ... ok\ntest_reordering_is_detectable (__main__.Tests.test_reordering_is_detectable) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.017s\n\nOK\n"
+    },
+    {
+      "script": "package_probe.py",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_duplicate_placement_single_asset (__main__.Tests.test_duplicate_placement_single_asset) ... ok\ntest_header_not_silently_ignored (__main__.Tests.test_header_not_silently_ignored) ... ok\ntest_independent_expected_inventory (__main__.Tests.test_independent_expected_inventory) ... ok\ntest_order_is_not_multiset_equality (__main__.Tests.test_order_is_not_multiset_equality) ... ok\ntest_paragraph_only_is_incomplete (__main__.Tests.test_paragraph_only_is_incomplete) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.257s\n\nOK\n"
+    },
+    {
+      "script": "generated_probe.py",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_asset_occurrences (__main__.Tests.test_asset_occurrences) ... ok\ntest_header_accounting_boundary (__main__.Tests.test_header_accounting_boundary) ... ok\ntest_ordered_blocks (__main__.Tests.test_ordered_blocks) ... ok\ntest_paragraph_only_omits_table (__main__.Tests.test_paragraph_only_omits_table) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.447s\n\nOK\n"
+    },
+    {
+      "script": "markdown_probe.py",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_exact_source_ledger (__main__.Tests.test_exact_source_ledger) ... ok\ntest_html_is_tokenized_not_rendered (__main__.Tests.test_html_is_tokenized_not_rendered) ... ok\ntest_image_and_fence (__main__.Tests.test_image_and_fence) ... ok\ntest_malformed (__main__.Tests.test_malformed) ... ok\ntest_reference_link (__main__.Tests.test_reference_link) ... ok\ntest_unsafe_link_difference (__main__.Tests.test_unsafe_link_difference) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.014s\n\nOK\n"
+    },
+    {
+      "script": "disposition_probe.py",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_complete (__main__.Tests.test_complete) ... ok\ntest_encoded_targets (__main__.Tests.test_encoded_targets) ... ok\ntest_explanation (__main__.Tests.test_explanation) ... ok\ntest_missing_and_overlap (__main__.Tests.test_missing_and_overlap) ... ok\ntest_unaccounted (__main__.Tests.test_unaccounted) ... ok\ntest_unsupported (__main__.Tests.test_unsupported) ... ok\ntest_utf8_boundary (__main__.Tests.test_utf8_boundary) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "script": "compare.py",
+      "returncode": 0,
+      "stdout": "{\n  \"python\": \"3.12.10\",\n  \"versions\": {\n    \"markdown-it-py\": \"4.2.0\",\n    \"mistune\": \"3.3.4\",\n    \"python-docx\": \"1.2.0\",\n    \"Pillow\": \"13.0.0\"\n  },\n  \"markdown_sha256\": \"169d699993517435c87ee15388b718141a38799a1149a0ec4a9f20200fa5410e\",\n  \"markdown_it_types\": [\n    \"blockquote_close\",\n    \"blockquote_open\",\n    \"bullet_list_close\",\n    \"bullet_list_open\",\n    \"code_inline\",\n    \"em_close\",\n    \"em_open\",\n    \"fence\",\n    \"heading_close\",\n    \"heading_open\",\n    \"hr\",\n    \"html_inline\",\n    \"image\",\n    \"inline\",\n    \"link_close\",\n    \"link_open\",\n    \"list_item_close\",\n    \"list_item_open\",\n    \"ordered_list_close\",\n    \"ordered_list_open\",\n    \"paragraph_close\",\n    \"paragraph_open\",\n    \"strong_close\",\n    \"strong_open\",\n    \"table_close\",\n    \"table_open\",\n    \"tbody_close\",\n    \"tbody_open\",\n    \"td_close\",\n    \"td_open\",\n    \"text\",\n    \"th_close\",\n    \"th_open\",\n    \"thead_close\",\n    \"thead_open\",\n    \"tr_close\",\n    \"tr_open\"\n  ],\n  \"mistune_types\": [\n    \"blank_line\",\n    \"block_code\",\n    \"block_quote\",\n    \"block_text\",\n    \"codespan\",\n    \"emphasis\",\n    \"heading\",\n    \"image\",\n    \"inline_html\",\n    \"link\",\n    \"list\",\n    \"list_item\",\n    \"paragraph\",\n    \"strong\",\n    \"table\",\n    \"table_body\",\n    \"table_cell\",\n    \"table_head\",\n    \"table_row\",\n    \"text\",\n    \"thematic_break\"\n  ],\n  \"markdown_it_links_images\": [\n    {\n      \"type\": \"link_open\",\n      \"content\": \"\",\n      \"attrs\": {\n        \"href\": \"https://example.com/\"\n      },\n      \"map\": null\n    },\n    {\n      \"type\": \"image\",\n      \"content\": \"Local image\",\n      \"attrs\": {\n        \"src\": \"../media/anchor.svg\",\n        \"alt\": \"\"\n      },\n      \"map\": null\n    },\n    {\n      \"type\": \"image\",\n      \"content\": \"Missing image\",\n      \"attrs\": {\n        \"src\": \"missing.png\",\n        \"alt\": \"\"\n      },\n      \"map\": null\n    }\n  ],\n  \"mistune_links_images\": [\n    {\n      \"type\": \"link\",\n      \"children\": [\n        {\n          \"type\": \"text\",\n          \"raw\": \"Example\"\n        }\n      ],\n      \"attrs\": {\n        \"url\": \"https://example.com/\"\n      }\n    },\n    {\n      \"type\": \"image\",\n      \"children\": [\n        {\n          \"type\": \"text\",\n          \"raw\": \"Local image\"\n        }\n      ],\n      \"attrs\": {\n        \"url\": \"../media/anchor.svg\"\n      }\n    },\n    {\n      \"type\": \"image\",\n      \"children\": [\n        {\n          \"type\": \"text\",\n          \"raw\": \"Missing image\"\n        }\n      ],\n      \"attrs\": {\n        \"url\": \"missing.png\"\n      }\n    },\n    {\n      \"type\": \"link\",\n      \"children\": [\n        {\n          \"type\": \"text\",\n          \"raw\": \"Unsafe link\"\n        }\n      ],\n      \"attrs\": {\n        \"url\": \"javascript:alert%281%29\"\n      }\n    }\n  ],\n  \"docx\": {\n    \"xml_blocks\": [\n      \"p\",\n      \"p\",\n      \"p\",\n      \"p\",\n      \"p\",\n      \"tbl\",\n      \"p\",\n      \"p\",\n      \"p\",\n      \"sectPr\"\n    ],\n    \"xml_text\": [\n      \"Synthetic title\",\n      \"Heading\",\n      \"Unicode: caf\u00e9, \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41, \u65e5\u672c\u8a9e, \u03b1\u03b2\u03b3. \",\n      \"Bold\",\n      \"italic\",\n      \"First\",\n      \"Second\",\n      \"Feature\",\n      \"Value\",\n      \"Alpha\",\n      \"One\",\n      \"Before image\",\n      \"After image\"\n    ],\n    \"media\": [\n      \"word/media/image1.png\"\n    ],\n    \"drawing_refs\": 1,\n    \"library_paragraphs\": [\n      \"Synthetic title\",\n      \"Heading\",\n      \"Unicode: caf\u00e9, \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41, \u65e5\u672c\u8a9e, \u03b1\u03b2\u03b3. Bolditalic\",\n      \"First\",\n      \"Second\",\n      \"Before image\",\n      \"\",\n      \"After image\"\n    ],\n    \"library_tables\": [\n      [\n        [\n          \"Feature\",\n          \"Value\"\n        ],\n        [\n          \"Alpha\",\n          \"One\"\n        ]\n      ]\n    ],\n    \"library_inline_shapes\": 1\n  }\n}\n",
+      "stderr": ""
+    }
+  ]
+}
