@@ -25,3 +25,7 @@ The Markdown fixture includes headings, Unicode, emphasis, inline and fenced cod
 | #92 | Parser comparison pending |
 
 For every run record date, browser/OS or parser version, origin, fixture identity (git hash-object or SHA-256 with algorithm named), copy method, expected/actual results, error/recovery and limitations. Never store private clipboard content or authenticated URLs. All destination compatibility statuses remain Unknown until actual evidence. No issue is closed merely because an artifact exists.
+
+## Candidate transformation experiment (after #174)
+
+Open http://localhost:8765/spikes/m3/clipboard/recovery.html. This hand-authored synthetic alternative is not a converter or a production profile. Compare against E01–E11 from the original clipboard fixture using the same browser and explicit rich write route. Separate paragraphs replace the br; a flat list adds an explicit nested marker; row-labelled paragraphs repeat the table headers intentionally and preserve cell values/order; inline code is deliberately plain literal text with formatting loss disclosed. Other constructs are controls. Copy to the local receiver first, then copy again and manually paste into a fresh unpublished Article. Verify link target, visible list separation and hierarchy marker, table row labels and values, code whitespace and all controls before/after any corrections and reopen. Record browser, local fixture hash, timing and failures. Do not treat the hand-authored fixture as proof of automatic reconciliation or approved transformation. No runtime results yet.
