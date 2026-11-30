@@ -1,6 +1,6 @@
 # M3.4 parser feasibility synthesis — F09/F10
 
-Status: interim evidence and proposed boundaries; not gate acceptance | 2026-11-25
+Status: interim evidence and proposed boundaries; not gate acceptance | Updated 2026-11-30
 Refs #91 #92. Scope remains as defined in the PRD and acceptance criteria.
 
 ## Evidence ledger
@@ -15,6 +15,8 @@ Refs #91 #92. Scope remains as defined in the PRD and acceptance criteria.
 
 These are historical run records, not a new independent execution. Do not add counts across repeated runs as unique tests.
 
+**Current reproducibility evidence:** [PR #170 pinned aggregate report](parser-pinned-regression-2026-11-30.md) records a clean detached LF checkout at c02b9dd2, Windows/Python 3.12.10, all ten manifest blobs and four direct pins matching, eight scripts exiting zero and 49 unittest methods passing. This supersedes earlier partial and dependency-drift run records for the aggregate baseline only. The report was reviewed against the manifest; raw output is pending #171 and #151 remains open for owner acceptance. No independent rerun or raw JSON review performed in this update.
+
 ## Candidate source subset (proposed, not destination compatibility)
 
 | Construct | Candidate disposition | Remaining evidence |
@@ -22,7 +24,7 @@ These are historical run records, not a new independent execution. Do not add co
 | DOCX paragraphs, ordinary headings/emphasis, lists | Preserve text, semantics and order | Validate styles, numbering, whitespace and breaks against independent expectations |
 | DOCX simple tables | Preserve cell order and boundaries | Multirow/multicell reconciliation; nested/merged recovery |
 | DOCX inline embedded raster images | Preserve occurrence order, asset identity and original bytes | Validate image type, limits, captions/alt and actual placement |
-| DOCX hyperlinks | Preserve label and validated target | [Generated DOCX probe](../../spikes/m3/parsers/package-probe.md), #144 records five passing tests against blob-verified source, including a generated external hyperlink label/target comparison. This is trusted-fixture evidence with dependency drift; validate broader hyperlink cases, anchors and invalid relationships against the pinned dependencies. |
+| DOCX hyperlinks | Preserve label and validated target | [Generated DOCX probe](../../spikes/m3/parsers/package-probe.md), #144 records five passing tests against blob-verified source, including a generated external hyperlink label/target comparison. The original record had dependency drift; the same probe is reported passing in the pinned aggregate #170. Broader hyperlink cases, anchors and invalid relationships still need validation. |
 | DOCX headers/footers, footnotes, tracked changes, text boxes, comments, charts, embedded objects | Inventory separately, report recoverable content or explicitly reject | Complete authored-part discovery, policy and recovery verification |
 | Markdown common blocks and inline markup, tables | Preserve semantics and source text | Dialect decision, line/inline provenance and reconciliation |
 | Markdown raw HTML, malformed syntax and unsafe URLs | Retain source accounting; inert handling or explicit rejection | Adversarial fixture suite, safe output checks |
@@ -42,7 +44,7 @@ No feature is silently dropped. A candidate disposition is a hypothesis, not a p
 
 | Gap | Next action | Gate |
 |---|---|---|
-| Exact reproducibility, dependency drift | Run all committed probes, record exact versions and file identities; reconcile current pins with observed runs | M3.4 |
+| Exact reproducibility, dependency drift | Reported successful in #170; preserve raw output (#171) and obtain #151 owner acceptance | M3.4 |
 | Markdown source accountability and dialect | Extend F10 with malformed/raw HTML, unsafe URI variants and reference-style syntax; compare source spans and preserved text | M3.4 |
 | DOCX unsupported content and safe rejection | Expand fixtures for auxiliary parts, hyperlinks, styles/numbering and complex structures; record explicit gaps | M3.4 |
 | Complete reconciliation and security | Specify contracts and limits; verify against implementation before MVP acceptance | M5/M6/M7 |
