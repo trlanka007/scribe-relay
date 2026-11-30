@@ -1,6 +1,6 @@
 # LinkedIn Article compatibility matrix
 
-Version 0.1 | Status: Initial profile; paste and draft persistence untested | 2026-11-25
+Version 0.1 | Status: Initial profile; scoped observations available, no supported designations promoted | 2026-11-30
 
 Native editor capability is documentation evidence, not proof of clipboard interoperability. Source: [LinkedIn editor help](https://www.linkedin.com/help/linkedin/answer/a522427/publishing-articles-on-linkedin?lang=en). All unknowns must remain unknown until tests are recorded per browser and copy method.
 
@@ -24,3 +24,18 @@ Native editor capability is documentation evidence, not proof of clipboard inter
 
 ## Profile lifecycle
 Version by destination, browser and copy method. Each supported designation needs repeatable paste and reopen results; native-only support may inform manual recovery but does not imply paste support. Record date and limitations; re-test on editor changes. Keep source inventory independent of destination rules.
+
+
+## Scoped observation register (not accepted profile)
+
+See [manual evidence dated 2026-11-30](../research/manual-browser-evidence-2026-11-30.md) for per-element observations, environment, copy route and limitations. The table above remains the unapproved profile; Unknown there means not yet established as repeatable support, not absence of observations.
+
+| Scope | Initial observation | Reopen observation |
+|---|---|---|
+| Edge explicit HTML/plain | Visual text, bold/italic, headings, links, ordinary lists, quote/divider and code block; br flattened, inline code appearance lost, nested items and table cells concatenated | Same visible results |
+| Chrome explicit HTML/plain | Same visible patterns | Unknown |
+| Rendered SVG selection, apparent Edge | Image/caption absent, anchors present | Unknown |
+| Native body PNG, apparent Edge | Image between anchors; caption entered and visible | Unknown |
+| Native cover PNG, apparent Edge | Labels visible, side borders cropped; credit/caption control | Unknown |
+
+Exact link targets, heading semantics, whitespace, alternate copy routes, other browsers and post-correction results remain unverified. No general support designation or fallback validation follows solely from this register.

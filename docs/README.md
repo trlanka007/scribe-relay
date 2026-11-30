@@ -21,6 +21,7 @@ Status: Discovery, requirements and feasibility documentation merged; experiment
 - [Interim parser feasibility synthesis (M3.4)](research/parser-feasibility-synthesis.md)
 - [Partial parser regression execution (M3.4)](research/parser-partial-regression-2026-11-26.md)
 - [Pinned aggregate parser regression evidence (M3.4, 2026-11-30)](research/parser-pinned-regression-2026-11-30.md)
+- [Manual browser observations (M3.2/M3.3, 2026-11-30)](research/manual-browser-evidence-2026-11-30.md)
 - [Manual media run sheet (M3.3)](testing/manual-linkedin-media-run-sheet.md)
 - [Preparation effort benchmark (M3.5)](research/preparation-effort-benchmark.md)
 - [Interim feasibility gate review (M3.6)](research/feasibility-gate-review.md)
